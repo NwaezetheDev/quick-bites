@@ -1,0 +1,38 @@
+# ========================
+# Copy this file to application.properties and fill in your values
+# DO NOT commit application.properties to git
+# ========================
+
+# Server
+server.port=8080
+
+# Supabase PostgreSQL
+spring.datasource.url=jdbc:postgresql://<SUPABASE_HOST>:5432/postgres
+spring.datasource.username=postgres
+spring.datasource.password=<YOUR_SUPABASE_PASSWORD>
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+# JWT
+jwt.secret=<YOUR_SECRET_KEY_MIN_32_CHARS>
+jwt.expiration=86400000
+
+# Redis
+spring.data.redis.host=localhost
+spring.data.redis.port=6379
+
+# Kafka
+spring.kafka.bootstrap-servers=localhost:9092
+spring.kafka.consumer.group-id=quickbites-group
+spring.kafka.consumer.auto-offset-reset=earliest
+
+# Rate Limiting (requests per minute per user)
+rate.limit.requests=60
+rate.limit.window-seconds=60
+
+# CORS - set to your frontend URL
+cors.allowed-origins=http://localhost:3000

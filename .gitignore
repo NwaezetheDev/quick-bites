@@ -1,0 +1,36 @@
+# Compiled class files
+*.class
+
+# Logs
+*.log
+
+# Maven
+target/
+quickbites-backend/target/
+
+# Application secrets - NEVER commit these
+quickbites-backend/src/main/resources/application.properties
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# VS Code
+.vscode/
+
+# Node.js
+node_modules/
+quickbites-frontend/node_modules/
+quickbites-frontend/.next/
+quickbites-frontend/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
